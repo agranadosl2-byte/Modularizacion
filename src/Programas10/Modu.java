@@ -67,6 +67,7 @@ public class Modu {
 			tablasDeMultiplicar();
 			break;
 		case 11:
+			System.out.println("Saliendo del programa...");
 			System.exit(0);
 		}
 	}
@@ -397,3 +398,4 @@ public class Modu {
 		}
 		
 }
+
